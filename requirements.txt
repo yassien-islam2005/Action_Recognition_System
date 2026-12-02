@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+pyyaml
+pytest
